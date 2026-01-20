@@ -1,0 +1,14 @@
+C:\Users\skeye\BOOK2\MAKEDOC_EXTRAS\makedocMaster\roslynConsoleApp\bin\Debug\net9.0\roslynConsoleApp.exe
+C:\Users\skeye\BOOK2\MAKEDOC_EXTRAS\makedocMaster\roslynConsoleApp\bin\Debug\net9.0\roslynConsoleApp.deps.json
+C:\Users\skeye\BOOK2\MAKEDOC_EXTRAS\makedocMaster\roslynConsoleApp\bin\Debug\net9.0\roslynConsoleApp.runtimeconfig.json
+C:\Users\skeye\BOOK2\MAKEDOC_EXTRAS\makedocMaster\roslynConsoleApp\bin\Debug\net9.0\roslynConsoleApp.dll
+C:\Users\skeye\BOOK2\MAKEDOC_EXTRAS\makedocMaster\roslynConsoleApp\bin\Debug\net9.0\roslynConsoleApp.pdb
+C:\Users\skeye\BOOK2\MAKEDOC_EXTRAS\makedocMaster\roslynConsoleApp\obj\Debug\net9.0\roslynConsoleApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\skeye\BOOK2\MAKEDOC_EXTRAS\makedocMaster\roslynConsoleApp\obj\Debug\net9.0\roslynConsoleApp.AssemblyInfoInputs.cache
+C:\Users\skeye\BOOK2\MAKEDOC_EXTRAS\makedocMaster\roslynConsoleApp\obj\Debug\net9.0\roslynConsoleApp.AssemblyInfo.cs
+C:\Users\skeye\BOOK2\MAKEDOC_EXTRAS\makedocMaster\roslynConsoleApp\obj\Debug\net9.0\roslynConsoleApp.csproj.CoreCompileInputs.cache
+C:\Users\skeye\BOOK2\MAKEDOC_EXTRAS\makedocMaster\roslynConsoleApp\obj\Debug\net9.0\roslynConsoleApp.dll
+C:\Users\skeye\BOOK2\MAKEDOC_EXTRAS\makedocMaster\roslynConsoleApp\obj\Debug\net9.0\refint\roslynConsoleApp.dll
+C:\Users\skeye\BOOK2\MAKEDOC_EXTRAS\makedocMaster\roslynConsoleApp\obj\Debug\net9.0\roslynConsoleApp.pdb
+C:\Users\skeye\BOOK2\MAKEDOC_EXTRAS\makedocMaster\roslynConsoleApp\obj\Debug\net9.0\roslynConsoleApp.genruntimeconfig.cache
+C:\Users\skeye\BOOK2\MAKEDOC_EXTRAS\makedocMaster\roslynConsoleApp\obj\Debug\net9.0\ref\roslynConsoleApp.dll

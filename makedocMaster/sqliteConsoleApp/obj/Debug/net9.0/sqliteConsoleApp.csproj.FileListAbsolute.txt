@@ -1,0 +1,14 @@
+C:\Users\skeye\BOOK2\MAKEDOC_EXTRAS\makedocMaster\sqliteConsoleApp\bin\Debug\net9.0\sqliteConsoleApp.exe
+C:\Users\skeye\BOOK2\MAKEDOC_EXTRAS\makedocMaster\sqliteConsoleApp\bin\Debug\net9.0\sqliteConsoleApp.deps.json
+C:\Users\skeye\BOOK2\MAKEDOC_EXTRAS\makedocMaster\sqliteConsoleApp\bin\Debug\net9.0\sqliteConsoleApp.runtimeconfig.json
+C:\Users\skeye\BOOK2\MAKEDOC_EXTRAS\makedocMaster\sqliteConsoleApp\bin\Debug\net9.0\sqliteConsoleApp.dll
+C:\Users\skeye\BOOK2\MAKEDOC_EXTRAS\makedocMaster\sqliteConsoleApp\bin\Debug\net9.0\sqliteConsoleApp.pdb
+C:\Users\skeye\BOOK2\MAKEDOC_EXTRAS\makedocMaster\sqliteConsoleApp\obj\Debug\net9.0\sqliteConsoleApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\skeye\BOOK2\MAKEDOC_EXTRAS\makedocMaster\sqliteConsoleApp\obj\Debug\net9.0\sqliteConsoleApp.AssemblyInfoInputs.cache
+C:\Users\skeye\BOOK2\MAKEDOC_EXTRAS\makedocMaster\sqliteConsoleApp\obj\Debug\net9.0\sqliteConsoleApp.AssemblyInfo.cs
+C:\Users\skeye\BOOK2\MAKEDOC_EXTRAS\makedocMaster\sqliteConsoleApp\obj\Debug\net9.0\sqliteConsoleApp.csproj.CoreCompileInputs.cache
+C:\Users\skeye\BOOK2\MAKEDOC_EXTRAS\makedocMaster\sqliteConsoleApp\obj\Debug\net9.0\sqliteConsoleApp.dll
+C:\Users\skeye\BOOK2\MAKEDOC_EXTRAS\makedocMaster\sqliteConsoleApp\obj\Debug\net9.0\refint\sqliteConsoleApp.dll
+C:\Users\skeye\BOOK2\MAKEDOC_EXTRAS\makedocMaster\sqliteConsoleApp\obj\Debug\net9.0\sqliteConsoleApp.pdb
+C:\Users\skeye\BOOK2\MAKEDOC_EXTRAS\makedocMaster\sqliteConsoleApp\obj\Debug\net9.0\sqliteConsoleApp.genruntimeconfig.cache
+C:\Users\skeye\BOOK2\MAKEDOC_EXTRAS\makedocMaster\sqliteConsoleApp\obj\Debug\net9.0\ref\sqliteConsoleApp.dll

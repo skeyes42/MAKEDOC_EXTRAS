@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="roslynConsoleApp/roslynConsoleApp.csproj" />
+  <Project Path="sqliteConsoleApp/sqliteConsoleApp.csproj" />
+  <Project Path="wordcomConsoleApp/wordcomConsoleApp.csproj" />
+</Solution>

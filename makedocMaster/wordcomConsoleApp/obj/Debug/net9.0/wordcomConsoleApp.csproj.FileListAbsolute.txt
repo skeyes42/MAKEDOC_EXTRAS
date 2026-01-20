@@ -1,0 +1,14 @@
+C:\Users\skeye\BOOK2\MAKEDOC_EXTRAS\makedocMaster\wordcomConsoleApp\bin\Debug\net9.0\wordcomConsoleApp.exe
+C:\Users\skeye\BOOK2\MAKEDOC_EXTRAS\makedocMaster\wordcomConsoleApp\bin\Debug\net9.0\wordcomConsoleApp.deps.json
+C:\Users\skeye\BOOK2\MAKEDOC_EXTRAS\makedocMaster\wordcomConsoleApp\bin\Debug\net9.0\wordcomConsoleApp.runtimeconfig.json
+C:\Users\skeye\BOOK2\MAKEDOC_EXTRAS\makedocMaster\wordcomConsoleApp\bin\Debug\net9.0\wordcomConsoleApp.dll
+C:\Users\skeye\BOOK2\MAKEDOC_EXTRAS\makedocMaster\wordcomConsoleApp\bin\Debug\net9.0\wordcomConsoleApp.pdb
+C:\Users\skeye\BOOK2\MAKEDOC_EXTRAS\makedocMaster\wordcomConsoleApp\obj\Debug\net9.0\wordcomConsoleApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\skeye\BOOK2\MAKEDOC_EXTRAS\makedocMaster\wordcomConsoleApp\obj\Debug\net9.0\wordcomConsoleApp.AssemblyInfoInputs.cache
+C:\Users\skeye\BOOK2\MAKEDOC_EXTRAS\makedocMaster\wordcomConsoleApp\obj\Debug\net9.0\wordcomConsoleApp.AssemblyInfo.cs
+C:\Users\skeye\BOOK2\MAKEDOC_EXTRAS\makedocMaster\wordcomConsoleApp\obj\Debug\net9.0\wordcomConsoleApp.csproj.CoreCompileInputs.cache
+C:\Users\skeye\BOOK2\MAKEDOC_EXTRAS\makedocMaster\wordcomConsoleApp\obj\Debug\net9.0\wordcomConsoleApp.dll
+C:\Users\skeye\BOOK2\MAKEDOC_EXTRAS\makedocMaster\wordcomConsoleApp\obj\Debug\net9.0\refint\wordcomConsoleApp.dll
+C:\Users\skeye\BOOK2\MAKEDOC_EXTRAS\makedocMaster\wordcomConsoleApp\obj\Debug\net9.0\wordcomConsoleApp.pdb
+C:\Users\skeye\BOOK2\MAKEDOC_EXTRAS\makedocMaster\wordcomConsoleApp\obj\Debug\net9.0\wordcomConsoleApp.genruntimeconfig.cache
+C:\Users\skeye\BOOK2\MAKEDOC_EXTRAS\makedocMaster\wordcomConsoleApp\obj\Debug\net9.0\ref\wordcomConsoleApp.dll
